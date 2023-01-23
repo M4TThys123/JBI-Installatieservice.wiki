@@ -2,7 +2,7 @@ Deze sprint JBI. Ik heb mij vooral gefocust op .
 
 
 # Coding conventies
-### GIT
+### `GitHub`
 * Goeie commit messages (gebruik hierbij ook gitmoji: https://gitmoji.dev/). 
 * Bij het het oplossen van een issue deze verwijzen in de commit message.
 * Documentatie schrijven in de `issues` onder comments op GitHub.
@@ -20,8 +20,7 @@ Deze sprint JBI. Ik heb mij vooral gefocust op .
 * Gebruik alleen let waar nodig.
 
 ### `Prismic.io`
-
-    Geen bevruik maken van een - in de benaming, dat zorgt ervoor dat het renderen van de API data niet lukt.
+* Geen gebruik maken van een `-` in de benaming. (anders kan je hem niet selecteren in `JavaScript`)
 
 [🎨 Ontwerpfase](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/wiki/%F0%9F%8E%A8-Ontwerpen)
 
