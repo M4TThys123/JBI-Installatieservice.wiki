@@ -1,5 +1,6 @@
 # 🖥️ Desktop verion - Homepage
 `Home page – Zero state – 1`
+
 ![wiki header](https://user-images.githubusercontent.com/70703948/214576706-f8f63477-35d8-4d5f-91a1-6747944204bc.png)
 
 
