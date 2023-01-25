@@ -53,7 +53,8 @@ Ik ben begonnen met het namaken van zijn oorspronkelijke logo, maar dan in hoger
 
 
 ### Iteratie fase `7`
-![Logo’s 7](https://user-images.githubusercontent.com/70703948/214546798-465ad94f-968e-406f-b438-47da6c828b6c.png)
+![Logo’s 7](https://user-images.githubusercontent.com/70703948/214590368-9313162b-91b9-47c6-a8b6-0f0d7deb61cc.png)
+
 
 
 
