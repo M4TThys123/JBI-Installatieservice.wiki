@@ -5,6 +5,9 @@
 
 
 # 📱 Mobile versie - Homepage
+![Mobile](https://user-images.githubusercontent.com/70703948/214589918-1c340453-138c-4194-999f-37fa4f768f6e.png)
+
+
 # 🔴 Oplossen van issues 
 ## Make a color palette [#10](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/10) 
 Ik heb de kleuren van de oude website overgenomen. 
