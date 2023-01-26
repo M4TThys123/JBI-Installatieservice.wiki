@@ -13,7 +13,8 @@ Deze sprint JBI. Ik heb mij vooral gefocust op .
 * Gebruik maken van Blocks, Elements and Modifiers (BEM)
 
 ### `CSS`
-* Geen @imports gebruiken voor het inladen van fonts.
+* Geen @imports gebruiken voor het inladen van fonts.]
+* Responsive website
 
 ### `JavaScript`
 * Gebruik const als er een variable is die niet wordt veranderd.
