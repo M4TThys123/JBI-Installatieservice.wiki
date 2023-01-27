@@ -1,4 +1,4 @@
-# Welkom bij SPRINT-18-Webapplicatie wiki!
+# Welkom bij JBI Webapplicatie wiki!
 ## 🧭 Navigeer door deze wiki heen.
 * [👀 Analyseren](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%91%80-Analyseren)
 * [🎨 Ontwerpen](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%8E%A8-Ontwerpen)
