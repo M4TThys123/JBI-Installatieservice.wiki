@@ -60,3 +60,5 @@ Ik ben begonnen met het namaken van zijn oorspronkelijke logo, maar dan in hoger
 
 ## Make a prototype in XD[#2](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/2)
 ### Homepage iteratie slag 1
+
+[🔨 Bouwen](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%94%A8-Bouwen)
