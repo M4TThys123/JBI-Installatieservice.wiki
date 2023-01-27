@@ -1,4 +1,6 @@
 Deze sprint JBI. Ik heb mij vooral gefocust op . 
+## Toevoegen
+
 
 
 # Coding conventies
@@ -23,5 +25,5 @@ Deze sprint JBI. Ik heb mij vooral gefocust op .
 ### `Prismic.io`
 * Geen gebruik maken van een `-` in de benaming. (anders kan je hem niet selecteren in `JavaScript`)
 
-[🎨 Ontwerpfase](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/wiki/%F0%9F%8E%A8-Ontwerpen)
+[🎨 Ontwerpfase](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%8E%A8-Ontwerpen)
 
