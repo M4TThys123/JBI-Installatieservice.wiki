@@ -39,3 +39,5 @@ Resulteert in:
     </ul>
 </div>
 ```
+
+[⚙️ Integreren & Testen ✨](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%E2%9A%99%EF%B8%8F-Integreren-&-Testen-%E2%9C%A8)
