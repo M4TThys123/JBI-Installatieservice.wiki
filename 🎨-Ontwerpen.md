@@ -28,7 +28,8 @@ Dit is de originele website van[🌐 JBInstalatie](https://www.jbinstallatieserv
 ```
 
 ## Make a logo [#12](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/12)
-Op verzoek van de opdrachtgever heb ik een nieuw logo gemaakt. Ik heb in illustrator 7 iteratie fases doorlopen, tijdens die fases heb ik feedback gevraagd en verwerkt van de opdrachtgever. 
+Op mijn eigen verzoek heb ik ik een nieuw logo gemaakt. In eerste instantie woud de opdrachtgever bij het oude logo blijven, omdat hij hier aan gewent is. Maar ik hem overtuigd, om op sommige plekken mijn nieuwe logo te gebruiken.
+Ik heb in illustrator 7 iteratie fases doorlopen, tijdens die fases heb ik feedback gevraagd en verwerkt van de opdrachtgever. 
 
 ### Iteratie fase `1`
 ![Logo’s 1](https://user-images.githubusercontent.com/70703948/214545803-60db9cf9-ebe9-4e27-9646-6375bcdead87.png)
