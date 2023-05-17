@@ -56,7 +56,10 @@ Ik ben begonnen met het namaken van zijn oorspronkelijke logo, maar dan in hoger
 ### Iteratie fase `7`
 ![Logo’s 7](https://user-images.githubusercontent.com/70703948/214590368-9313162b-91b9-47c6-a8b6-0f0d7deb61cc.png)
 
-
+## Overtuigen van mijn ideeën
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/97a9a822-d1b6-489c-9c23-a50321409261)
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/1b3048a1-330c-4c05-8481-095d842aea71)
+In het rood zie je de logo's. De blauwe versie is het oude logo. Naar mijn idee was het beter om mijn witte logo te gebruiken, aangezien deze beter bij het design past. Doormiddel van de vergleiking van deze logo's heb ik de opdrachtgever kunnen overtuigen van mijn keuze.
 
 
 ## Make a prototype in XD[#2](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/2)
