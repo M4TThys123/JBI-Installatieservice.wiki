@@ -64,4 +64,14 @@ In het rood zie je de logo's. De blauwe versie is het oude logo. Naar mijn idee 
 ## Make a prototype in XD[#2](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/2)
 ### Homepage iteratie slag 1
 
+# Feedback sessie `<ContactForm>` component
+Ik heb een sessie gehouden met een eerste jaars student met een achtergrond in vormgeving en interface design.
+
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/d45b4839-6d74-453c-b1d7-e07a1267178a)
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/7b3e9909-db15-4de9-9c74-07daef7b5611)
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/9e6c4ded-673c-4956-8018-d888a567ac77)
+
+
+
+
 [🔨 Bouwen](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%94%A8-Bouwen)
