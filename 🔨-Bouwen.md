@@ -1,4 +1,116 @@
+Gedurende ben ik in de bouwfase erg vaak van gedachte geswitcht over het framework die ik wil gebruiken. Dit heeft er ook mee te maken dat ik dit project niet in sprint 18 heb afgemaakt. Echter heb ik wel dingen geleerd en gebouwd in de verschillende frameworks, daarom staan in deze wiki documentatie over `Vue` en `Svelte`
+
+### Vue 2
+In eerste instatntie wou ik mijn project in `Vue 2` maken, omdat ik wist dat bij Orderli (stage) zij werken in vue. Maar tijdens het bouwen kwam ik er achter dat het coderen te veel tijd kosten.
+
+### Svelte
+Toen heb ik besloten om te switchen naar `Svelte`, omdat ik hier al ervaring in had. 
+
+### Vue 2
+Tijdens mijn stage heb ik super veel dingen gebouwd en geleerd, daarom heb ik gekozen om wederom een switch te maken.
+
+
 Ik was mijn project set up begonnen met bouwen in Vue.js. Het leek mij verstandig, omdat 🎉**Orderli** gebruik maakt van `Vue.js v2.7`. Ik ben er achter gekomen dat ik `Vue.js` erg vindt lijken op `Svelte`. 
+
+# Afronden van issues van `Svelte`.
+## Fetch Prismic.io data #6 [#6](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/6)
+### To do:
+- [ ] Load data using *Best-Practice`
+- [ ]  Add a `Prefetch`
+
+# Data Fetching/Loading 
+![IMG_4976](https://user-images.githubusercontent.com/70703948/216359109-6dbf3b7a-fd96-4f87-b173-fe74a79a5abf.JPG)
+[Bron](https://www.youtube.com/watch?v=EQy-AYhZIlE)
+
+Met de `load` functie kan je data vanuit de `+page.js` naar de `+page.svelte` sturen.
+
+`+page.svelte`
+
+```html
+<script>
+	export let data;
+	console.log(data)
+	const { products } = data; 
+</script>
+
+<h1>Shop</h1>
+{#each products as product}
+	<h2>{product.title}</h2>
+	<p>{product.description}</p>
+{/each}
+```
+
+# Best Practice
+
+- Gebruiken bij 1 of meer `fetches`
+- Nu heb je geen **waterfall**
+- `fetches` worden paralel uitgevoerd.
+
+`+page.js`
+
+```jsx
+export const load = async ({ fetch }) => {
+	// Async Fetch 1
+	const fetchProducts = async () => {
+		const productRes = await fetch('https://dummyjson.com/products?limit=10');
+		const productData = await productRes.json();
+		return productData.products;
+	};
+
+	// Async Fetch 2
+	const fetchUsers = async () => {
+		const usersRes = await fetch('https://dummyjson.com/users?limit=10');
+		const usersData = await usersRes.json();
+		return usersData.users;
+	};
+
+	return {
+		products: fetchProducts(),
+		users: fetchUsers()
+	};
+};
+```
+
+# ~~Bad Practice~~
+
+- Gebruiken bij 1 of meer `fetches`
+
+```jsx
+export const load = async ({ fetch }) => {
+    // Fetch 1
+    const productRes = await fetch ('https://dummyjson.com/products?limit=10')
+    const productData = await productRes.json()
+    const products = productData.products
+
+    // Fetch 2
+    const usersRes = await fetch ('https://dummyjson.com/users?limit=10')
+    const usersData = await usersRes.json()
+    const users = usersData.users
+
+    return {
+        products: products,
+        users: users
+    }
+}
+```
+
+# Prefetch
+
+`+layout.svelte`
+
+Voeg **`data-sveltekit-prefetch` toe aan een `<a></a>`**
+
+```jsx
+<nav>
+	<a href="/">Home</a>
+	<a href="/shop" **data-sveltekit-prefetch**>Shop</a>
+	<a href="/movies" **data-sveltekit-prefetch**>Movies</a>
+</nav>
+```
+
+
+
+
 
 ## Creating a Vue Application
 ### 🎉 Initialized `Vue.js` Application 
