@@ -23,8 +23,8 @@ Voor commits naar de main gebruik ik GitMoji's om het leuker te maken voor mijze
 Merges heb ik gedaan vanuit GItHub Desktop
 <img width="1423" alt="Screenshot 2023-05-22 at 13 33 50" src="https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/7124b426-4bef-4f42-bd3a-1d0a69ba31b8">
 
-## Pull-Request
-## 🔹🔵 CMS Data [#22](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/22)
+## 🔹🔵 CMS Data [#22](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/22) - Pull-Request
+
 Dit was mijn eerste keer waarbij ik een host was van een `pull request`. Tijdens samenwerking heb ik mijn code vaak laten reviewen. Dit is een van de principes die ik nog niet 100% snapte.
 
 ## 🔹🔵 Fixen van Production Deployment [#21](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/21)
