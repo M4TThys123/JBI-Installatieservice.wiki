@@ -152,6 +152,14 @@ Resulteert in:
 </div>
 ```
 
+## ## 🔹🔵  `Static` images [#16](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/16)
+
+ `~/static/images`
+
+```html
+<img src="images/nav_element1.png" alt="">
+```
+
 ## 🔹🔵 Footer [#19](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/19)
 ### Versie 1:
 ![Screenshot 2023-05-22 at 13 02 48](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/6e0238f4-2162-4125-969f-6f67519b0b1a)
