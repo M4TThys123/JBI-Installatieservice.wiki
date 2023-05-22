@@ -4,9 +4,25 @@ Ik heb mijn website live gezet op Vercel. Je kunt ervoor kiezen om de webiste te
 
 # GitHub (Desktop)
 ## Commits
+Voor commits naar de main gebruik ik GitMoji's om het leuker te maken voor mijzelf.
+<img width="1414" alt="Screenshot 2023-05-22 at 13 31 58" src="https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/fdf8d860-f426-4f59-8b41-aa3e890073b8">
+
 ## Branches
+### Production branch
+<img width="446" alt="Screenshot 2023-05-22 at 13 30 07" src="https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/e7ee50d1-95ab-4426-bae6-a9bb6db6b2fb">
+
+### feature/branches
+<img width="448" alt="Screenshot 2023-05-22 at 13 31 20" src="https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/87e8b6ab-f8ba-4cf4-b0c4-8471ae1b45cb">
+
+
+### Oude branches
+<img width="441" alt="Screenshot 2023-05-22 at 13 30 47" src="https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/69d40a2f-a1d7-4d5f-b4a0-4d3d16e0358d">
+
+
 ## Merges
 ## Pull-Request
+## 🔹🔵 CMS Data [#22](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/22)
+Dit was mijn eerste keer waarbij ik een host was van een `pull request`. Tijdens samenwerking heb ik mijn code vaak laten reviewen. Dit is een van de principes die ik nog niet 100% snapte.
 
 ## 🔹🔵 Fixen van Production Deployment [#21](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/21)
 
