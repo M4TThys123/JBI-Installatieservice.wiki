@@ -1,3 +1,6 @@
+Overzicht met alle XD Interfaces
+[XD Exports](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/XD-Exports)
+
 # 🖥️ Desktop verion - Homepage
 `Home page – Zero state – 1`
 
