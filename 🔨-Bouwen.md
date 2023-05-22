@@ -174,5 +174,249 @@ Resulteert in:
 - [x]  `Bellen` button
 - [x]  Social logo’s
 
+🔹🔵 Navigation bar & Vue Router [#18](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/18)
+### Eerste versie
+
+---
+<img width="652" alt="Screenshot 2023-04-30 at 22 05 05" src="https://user-images.githubusercontent.com/70703948/235373959-8d404f08-9e97-458f-955a-ab9da5cd329b.png">
+
+
+
+Bij deze eerste versie heb ik de basis van de `Vue Router` opgezet en de router-links heb ik in mijn HTML gezet. Navigeren werkt in vue niet via <a> elementen, maar vie de `Vue Router`
+
+`<template>`
+
+```jsx
+<section class="collapse navbar-collapse" id="navbarNav">
+	<ul class="navbar-nav ">
+		<li class="nav-item">
+			<router-link to="/" class="nav-link">Home</router-link>
+		</li>
+		<li class="nav-item">
+			<router-link to="/over" class="nav-link">Over</router-link>
+		</li>
+		<li class="nav-item">
+			<router-link to="/diensten" class="nav-link">Diensten</router-link>
+		</li>
+		<li class="nav-item">
+			<router-link to="/partners" class="nav-link">Partners</router-link>
+		</li>
+		<li class="nav-item">
+			<router-link to="/contact" class="nav-link">Contact</router-link>
+		</li>
+	</ul>
+</section>
+```
+
+## Vue Router
+
+Ik heb de Vue Router library geïnstalleerd, deze geeft de mogelijkheid om te navigeren tussen verschillende routes. Maar geeft ook de mogelijkheid om deze te beheren. De Router maakt gebruik van componenten voor het renderen van routes. Al deze routes zijn gedefinieerd in een bestand. Bijvoorbeeld `src/router/index.js`
+
+### **Installeren:**
+
+1. Installeer van de Vue Router
+
+```bash
+	npm install vue-router
+```
+
+1. Importeer van de Vue Router: In het bestand waar je de router wilt gebruiken (bijvoorbeeld **`main.js`**)
+
+```jsx
+import Vue from 'vue'
+import VueRouter from 'vue-router'
+
+Vue.use(VueRouter)
+```
+
+3. Definieer van de routes in **`index.js`**
+
+```jsx
+import { createRouter, createWebHistory } from 'vue-router'
+import Home from '../views/Home.vue'
+import Diensten from '../views/Diensten.vue'
+
+const routes = [
+    {
+        path: '/',
+        name: 'Home',
+        component: Home
+    },
+    {
+        path: '/diensten',
+        name: 'Diensten',
+        component: Diensten
+    },
+]
+```
+
+1. Maken van de router in de ********`main.js`********
+
+```jsx
+// import { createApp } from 'vue'
+// import App from './App.vue'
+import router from './router'
+
+// const app = createApp(App)
+app.use(router)
+// app.mount('#app')
+```
+
+1. Navigeren door de applicatie met de links
+
+```jsx
+<router-link to="/">Home</router-link>
+<router-link to="/diensten">Diensten</router-link>
+```
+
+1. Render de router-view in de **************`app.vue`**************, components per route te renderen
+
+```jsx
+<template>
+  <Header></Header>
+
+    <main>
+      <router-view class="views"/>
+    </main>
+</template>
+```
+
+### `index.js` Template
+
+```jsx
+import { createRouter, createWebHistory } from 'vue-router'
+import Home from '../views/Home.vue'
+import Diensten from '../views/Diensten.vue'
+
+const routes = [
+    {
+        path: '/',
+        name: 'Home',
+        component: Home
+    },
+    {
+        path: '/diensten',
+        name: 'Diensten',
+        component: Diensten
+    },
+]
+
+const router = createRouter({
+    history: createWebHistory(),
+    routes
+})
+
+export default router
+```
+
+### Versie 2
+---
+<img width="1014" alt="Screenshot 2023-04-30 at 22 07 13" src="https://user-images.githubusercontent.com/70703948/235374019-bd23a44f-c30d-4b08-aba8-64a9357cfb8c.png">
+Ik ben begonnen door het refactoren van mijn oude code, daarnaast heb ik super veel HTML & CSS toegevoegd. Maar ik kwam er achter dat ik het mijzelf super moeilijk maak, doordat ik zoveel code staan kan ik niks meer kan lezen of vinden.
+
+ Ik heb wel een HamburgerMenu component gemaakt die ook geanimeerd is, daarnaast heb ik een `blur` gemaakt voor de achtergrond.
+
+`HamburgerMenu` component
+
+```html
+<template>
+  <button id="ham-burger" @click="toggleNav" :class="{ 'open': isNavOpen }">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</template>
+```
+
+`blur`
+
+```css
+.blur{
+  backdrop-filter: blur(24px);
+}
+```
+
+`Brakepoint` gebruikt
+
+```css
+@media only screen and (min-width: 0px) and (max-width: 1024px) {
+
+}
+
+@media only screen and (min-width: 0px) and (max-width: 750px) {
+
+}
+```
+
+### Versie 3
+---
+
+Ik ben begonnen door het refactoren van mijn 2 ouder versies. Deze versie ga ik code schrijven die door mijn router constance heen loopt. Hiervoor heb ik eerst een nav template gemaakt.
+
+`nav template`
+
+```html
+<nav class="nav__menu">
+	<ul class="nav__list">
+		<li class="nav__link">
+		<router-link class="nav__link" to="/"> Temple nav</router-link>
+		</li>
+	</ul>
+</nav>
+```
+
+Vervolgens heb ik een `v-for` gemaakt, dat is een for-loop in vue. 
+In eerste instantie heb ik deze data uit mijn routes `data()` object gehaald om te testen, maar deze staat ook al in mijn index.js.
+
+```jsx
+data() {
+    return {
+      routes: [
+        {
+          path: '/',
+          name: 'Home',
+        },
+        {
+          path: '/diensten',
+          name: 'Diensten',
+        },
+      ]
+    }
+  }
+```
+
+Nadat deze loop werkte heb ik een nieuwe v-for gemaakt met de data uit de router.
+
+`<template>` v-for met data uit de router 
+
+```html
+<template>
+	<nav class="nav__menu">
+		<ul class="nav__list">
+			<li class="nav__link"
+					v-for="(route, index) in router().options.routes" :key="index">
+				<router-link class="nav__link" :to="route.path"> {{ route.name}}</router-link>
+			</li>
+		</ul>
+	</nav>
+</template>
+```
+
+`<script>` Importeren van de index.js
+
+```jsx
+import router from '/src/router/index.js'
+```
+
+### Styling
+
+Vervolgens ben ik verder gegaan met het stylen van mijn navigatie-menu
+
+### Versie 4 Mobile nav
+
+---
+![Screenshot 2023-05-22 at 13 10 51](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/83bcc97a-08bf-4ab7-a7ba-910a35689ead)
+
 
 [⚙️ Integreren & Testen ✨](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%E2%9A%99%EF%B8%8F-Integreren-&-Testen-%E2%9C%A8)
