@@ -73,5 +73,12 @@ Het kan zijn dat mijn vue.js niet goed is gemount voor productie.
 ## Bedenk een oplossing
 `play()` error komen overeen, die ga ik als eerst op losing.
 
+## 🔹🔵  Fetch basic `Prismic` data [#22](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/22)
+### To-do:
+- [ ]  Fetch basic `Prismic` data
+- [ ]  Store all data in `prismic`
+- [ ]  Make a `Prismic` view component
+- [ ]  Make a `Prismic` section component
+
 [🎨 Ontwerpfase](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%8E%A8-Ontwerpen)
 
