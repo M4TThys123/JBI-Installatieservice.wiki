@@ -31,6 +31,15 @@
 ### Has children focus state & has children state
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/792faafc-9d0a-455a-88ca-f2bb856a3a5a)
 
+## Micro interactions
+1. Button Animation: Add a subtle animation to the send button when clicked, such as a pulsating effect or a spinning animation. This animation can visually indicate that the form is being processed.
 
+2. Success Message: After the form is successfully submitted, display a success message near the form or in a modal popup. You can animate the appearance of the success message to draw attention to it.
+
+3. Loading Spinner: While the form is being processed, display a loading spinner next to the send button to indicate that the submission is in progress. This can help set user expectations and reassure them that their form is being processed.
+
+4. Disable Send Button: Disable the send button immediately after the form is submitted to prevent multiple submissions. This gives users a visual cue that their action has been processed and avoids accidental duplicate submissions.
+
+5. Form Clearing: After a successful submission, automatically clear the form fields or provide a “Clear” button that allows users to easily reset the form for their next submission. This micro interaction can save users time and provide a sense of completion.
 
 
