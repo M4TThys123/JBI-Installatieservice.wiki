@@ -31,7 +31,8 @@
 ### Has children focus state & has children state
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/792faafc-9d0a-455a-88ca-f2bb856a3a5a)
 
-## Micro interactions
+# Form & UI-States
+### Micro interactions voor een form
 1. Button Animation: Add a subtle animation to the send button when clicked, such as a pulsating effect or a spinning animation. This animation can visually indicate that the form is being processed.
 
 2. Success Message: After the form is successfully submitted, display a success message near the form or in a modal popup. You can animate the appearance of the success message to draw attention to it.
@@ -41,5 +42,29 @@
 4. Disable Send Button: Disable the send button immediately after the form is submitted to prevent multiple submissions. This gives users a visual cue that their action has been processed and avoids accidental duplicate submissions.
 
 5. Form Clearing: After a successful submission, automatically clear the form fields or provide a “Clear” button that allows users to easily reset the form for their next submission. This micro interaction can save users time and provide a sense of completion.
+
+
+## Iteratie 1
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/dbc72b7c-1631-4924-aea6-53b47b350343)
+
+## Iteratie slag 2
+### Zero state
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/2210d07b-de8c-4c5b-a789-88fa255421dd)
+`Disable Send Button`
+
+### Succes state
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/0be1a851-3baf-402c-baae-6af031a03b34)
+
+### Error state
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/020880a7-ae9b-464c-8362-133570828e7e)
+
+### Loading state
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/6bc268d0-2c62-44dc-aba8-645cf749d091)
+`Loading Spinner`
+
+### Verzonden Succes state
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/9bae5068-be75-4e91-be99-08f137bd05e8)
+`Success message` & `Form clearing`
+
 
 
