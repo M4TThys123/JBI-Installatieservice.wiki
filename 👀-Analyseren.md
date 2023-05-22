@@ -25,5 +25,16 @@ Deze sprint JBI. Ik heb mij vooral gefocust op .
 ### `Prismic.io`
 * Geen gebruik maken van een `-` in de benaming. (anders kan je hem niet selecteren in `JavaScript`)
 
+## 🔹🔵 Footer [#19](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/19)
+### To do:
+- [x]  Responsive
+- [x]  Mobile view
+- [x]  Header link
+- [x]  `Bellen` button
+- [x]  3 Nav lists met header en sub navs
+- [x]  Diveider line
+- [x]  Social logo’s
+- [x]  Copywirte
+
 [🎨 Ontwerpfase](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%8E%A8-Ontwerpen)
 
