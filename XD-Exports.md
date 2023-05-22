@@ -67,13 +67,23 @@
 `Success message` & `Form clearing`
 
 ## Contact View
+### iPhone 13 Pro & iPad Mini
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/e6b3b10e-41dd-4e50-9f7f-c6799adf8ca6)
 
+### iPad Mini (liggend)
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/3f362435-5722-4508-b08e-3537b7be567b)
 
+### Kleine laptop
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/bb4c1528-af0a-424a-932b-781de3ab77c8)
 
+### Groot scherm
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/0e86e753-dcef-4bb7-9939-a840b0f44ae1)
+
+### Breakdown schetsen
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/b9ca7d97-39d4-447f-9b5f-9847daa5a4e7)
+
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/7efbcc5d-27fc-4da3-a316-62287dcb1889)
+
 
 
 
