@@ -3,7 +3,7 @@
 * [👀 Analyseren](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%91%80-Analyseren)
 * [🎨 Ontwerpen](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%8E%A8-Ontwerpen)
 * [🔨 Bouwen](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%F0%9F%94%A8-Bouwen)
-* [⚙️ Integreren & Testen ✨](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%E2%9A%99%EF%B8%8F-Integreren-&-Testen-%E2%9C%A8)
+* [⚙️ Integreren](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%E2%9A%99%EF%B8%8F-Integreren-&-Testen-%E2%9C%A8)
 
 ## 🧭 Navigeer door deze repository heen.
 * [💻 Code](https://github.com/M4TThys123/SPRINT-18-Webapplicatie)
