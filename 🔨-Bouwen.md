@@ -418,5 +418,19 @@ Vervolgens ben ik verder gegaan met het stylen van mijn navigatie-menu
 ---
 ![Screenshot 2023-05-22 at 13 10 51](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/83bcc97a-08bf-4ab7-a7ba-910a35689ead)
 
+## 🔹🔵 Make a Page Transition [#15](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/15)
+Het is niet gelukt om de page transition live te krijgen.
+Dit is hoe de page transition er uit moest zien.
+[Page-Transition](https://m4tthys123.github.io/SPRINT-17-Creative-Coding/index.html)
+
+### Frontend/Vue Best Practice
+In Vue wordt het aanbevolen om directe manipulatie van de DOM met behulp van **`querySelector`** en **`querySelectorAll`** te vermijden. In plaats daarvan kunt u gebruikmaken van het template- en reactieve systeem van Vue om uw doelen te bereiken. Hier is hoe u de elementen in uw component kunt opvragen zonder gebruik te maken van **`querySelector`** en **`querySelectorAll`**:
+
+### Gebruiken van `ref`
+Om te refereren naar elementen in de `DOM`.
+
+```bash
+import { ref } from 'vue';
+```
 
 [⚙️ Integreren & Testen ✨](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%E2%9A%99%EF%B8%8F-Integreren-&-Testen-%E2%9C%A8)
