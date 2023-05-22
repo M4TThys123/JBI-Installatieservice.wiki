@@ -66,5 +66,7 @@
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/9bae5068-be75-4e91-be99-08f137bd05e8)
 `Success message` & `Form clearing`
 
-
+## Contact View
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/e6b3b10e-41dd-4e50-9f7f-c6799adf8ca6)
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/d57f15be-bfaf-4fc2-94a0-d8da18523e4d)
 
