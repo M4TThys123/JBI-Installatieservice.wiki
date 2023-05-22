@@ -71,6 +71,11 @@ Ik heb een sessie gehouden met een eerste jaars student met een achtergrond in v
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/7b3e9909-db15-4de9-9c74-07daef7b5611)
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/9e6c4ded-673c-4956-8018-d888a567ac77)
 
+## 🔹🔵 Footer [#19](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/19)
+## XD ontwerpen
+![Screenshot 2023-05-22 at 13 01 32](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/0c8c6830-2373-4f7c-881b-1e350b3653e5)
+- [x]  Responsive
+- [x]  Mobile view
 
 
 
