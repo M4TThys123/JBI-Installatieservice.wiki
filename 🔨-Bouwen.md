@@ -441,4 +441,52 @@ Om te refereren naar elementen in de `DOM`.
 import { ref } from 'vue';
 ```
 
+## 🔹🔵  Fetch basic `Prismic` data [#22](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/22)
+### `PrismicData-1.vue`
+
+Voor deze fetch heb ik gebruik gemaakt van de **`fetch`** hook van vue. 
+
+```bash
+npm install prismic-javascript
+```
+
+Op basis van een artikel over fetchen van prismic data, kwam ik uit bij deze fetch, maar ik kreeg super veel errors. Ik vermoed dat deze documentatie voor Vue 2 was. Ik maak gebrijk van vue 3
+
+```jsx
+<template>
+  <div>
+    <h1>{{ document.data.title }}</h1>
+    <p>{{ document.data.description }}</p>
+  </div>
+</template>
+
+<script>
+import Prismic from 'prismic-javascript'
+
+export default {
+  name: 'PrismicData',
+  data() {
+    return {
+      document: null
+    }
+  },
+  async fetch() {
+    const apiEndpoint = 'https://jbinstallatieservice.cdn.prismic.io/api/v2'
+    const client = Prismic.client(apiEndpoint)
+
+    const document = await client.getSingle('main')
+
+    this.document = document
+  }
+}
+</script>
+```
+
+### `PrismicData-2.vue`
+
+Hiervoor heb ik gekozen om terug te gaan naar de documentatie van Vue/Prismic.
+
+```bash
+npm install @prismicio/vue
+```
 [⚙️ Integreren & Testen ✨](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%E2%9A%99%EF%B8%8F-Integreren-&-Testen-%E2%9C%A8)
