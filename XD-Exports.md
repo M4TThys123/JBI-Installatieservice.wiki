@@ -68,5 +68,12 @@
 
 ## Contact View
 ![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/e6b3b10e-41dd-4e50-9f7f-c6799adf8ca6)
-![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/d57f15be-bfaf-4fc2-94a0-d8da18523e4d)
+
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/3f362435-5722-4508-b08e-3537b7be567b)
+
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/bb4c1528-af0a-424a-932b-781de3ab77c8)
+
+![image](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/0e86e753-dcef-4bb7-9939-a840b0f44ae1)
+
+
 
