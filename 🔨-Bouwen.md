@@ -152,4 +152,27 @@ Resulteert in:
 </div>
 ```
 
+## 🔹🔵 Footer [#19](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/issues/19)
+### Versie 1:
+![Screenshot 2023-05-22 at 13 02 48](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/6e0238f4-2162-4125-969f-6f67519b0b1a)
+- [x]  Header link
+- [x]  3 Nav lists met header en sub navs
+- [x]  Copywirte
+
+### Versie 2:
+![Screenshot 2023-05-22 at 13 03 04](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/e68a966f-d342-4c77-9404-5e7f2657da00)
+- [x]  Diveider line
+
+
+### Versie 3:
+
+![Screenshot 2023-05-22 at 13 03 15](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/2832c7c1-7057-43ac-931e-43fb63f7e635)
+
+### Eind versie:
+![Screenshot 2023-05-22 at 13 00 19](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/assets/70703948/6d907c40-f661-4ce1-b82d-b338625d778a)
+
+- [x]  `Bellen` button
+- [x]  Social logo’s
+
+
 [⚙️ Integreren & Testen ✨](https://github.com/M4TThys123/SPRINT-18-Webapplicatie/wiki/%E2%9A%99%EF%B8%8F-Integreren-&-Testen-%E2%9C%A8)
